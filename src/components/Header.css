@@ -1,0 +1,15 @@
+.shoezynavbar{
+    background-color: #181818;
+}
+.shoezynavbar .navbar-brand {
+    color: white;
+}
+.shoezynavbar .nav-link {
+    color: white;
+}
+.shoezynavbar .navbar-brand:hover {
+    color: rgb(137, 133, 133);
+}
+.shoezynavbar .nav-link:hover {
+    color: rgb(137, 133, 133);
+}
