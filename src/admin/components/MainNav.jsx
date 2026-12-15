@@ -53,7 +53,7 @@ function MainNav({ toggleSidebar, handleShow }) {
                 </Button>
 
                 <Navbar.Brand className="ms-3 d-none d-sm-block">
-                    Shoezy Panel
+                    Admin Panel
                 </Navbar.Brand>
 
                 <Nav className="ms-auto">

@@ -34,7 +34,7 @@ function SideNav({ onNavigate })  {
 
             <Link to="/" className="sidebar-brand">
                 <IoBagOutline size={28} />
-                <span>Shoezy</span>
+                <span>FOOD MENU</span>
             </Link>
 
             <small className="sidebar-subtitle">
@@ -115,7 +115,7 @@ function SideNav({ onNavigate })  {
 
             <div className="mt-auto pt-4 text-center">
                 <small className="sidebar-subtitle">
-                    © 2026 Shoezy
+                    © 2026 food menu
                 </small>
             </div>
 
